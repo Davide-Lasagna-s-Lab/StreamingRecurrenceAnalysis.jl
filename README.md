@@ -1,6 +1,7 @@
 # StreamingRecurrenceAnalysis.jl
 
-**Archived.** This package is no longer developed. It is replaced by NearRecurrences.jl.
+**Archived.** This package is no longer developed. It is replaced by
+[NearRecurrences.jl](https://github.com/Davide-Lasagna-s-Lab/NearRecurrences.jl).
 
 NearRecurrences.jl searches the near recurrences of a simulation as it runs, as this package did. It
 keeps the last samples in a ring buffer, so that the trajectory is integrated once for every window of
